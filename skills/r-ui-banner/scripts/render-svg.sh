@@ -2,7 +2,7 @@
 set -euo pipefail
 
 if [ "$#" -lt 2 ]; then
-  echo "Usage: $(basename "$0") <input.svg> <output.png> [width=1080] [height=1080] [scale=2]" >&2
+  echo "Usage: $(basename "$0") <input.svg> <output.png> [width=1080] [height=1080] [scale=2] [bg_hex=090d14]" >&2
   exit 1
 fi
 
@@ -11,6 +11,8 @@ OUTPUT_PNG="$2"
 WIDTH="${3:-1080}"
 HEIGHT="${4:-1080}"
 SCALE="${5:-2}"
+BG_HEX="${6:-090d14}"
+BG_HEX="${BG_HEX#\#}"
 
 if [ ! -f "$INPUT_SVG" ]; then
   echo "error: input SVG not found: $INPUT_SVG" >&2
@@ -46,7 +48,7 @@ if [ -z "$CHROME" ]; then
   exit 1
 fi
 
-TMP_HTML="$(mktemp "${TMPDIR:-/tmp}/obsidian-render.XXXXXX.html")"
+TMP_HTML="$(mktemp "${TMPDIR:-/tmp}/r-ui-render.XXXXXX.html")"
 trap 'rm -f "$TMP_HTML"' EXIT
 
 cat > "$TMP_HTML" <<EOF
@@ -60,7 +62,7 @@ cat > "$TMP_HTML" <<EOF
     width: ${WIDTH}px;
     height: ${HEIGHT}px;
     overflow: hidden;
-    background: #090D14;
+    background: #${BG_HEX};
   }
   img {
     display: block;
@@ -81,7 +83,7 @@ EOF
   --hide-scrollbars \
   --window-size="${WIDTH},${HEIGHT}" \
   --force-device-scale-factor="${SCALE}" \
-  --default-background-color=090d14 \
+  --default-background-color="${BG_HEX}" \
   --screenshot="$ABS_PNG" \
   "file://${TMP_HTML}" >/dev/null 2>&1
 

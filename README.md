@@ -1,89 +1,108 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="r-UI — Obsidian-slate UI &amp; developer graphics agent skills" width="760" />
+  <img src="assets/banner.svg" alt="r-UI — Generic UI &amp; developer branding agent skills" width="760" />
 
-  <p><strong>Reusable agent skills for crisp, high-contrast obsidian-slate developer graphics.</strong></p>
+  <p><strong>Modular, palette-agnostic agent skills for logos, banners, OG cards, READMEs, and social launch graphics.</strong></p>
 
   <p>
     <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License: MIT" /></a>
-    <img src="https://img.shields.io/badge/skills.sh-compatible-FF8A33" alt="skills.sh compatible" />
+    <img src="https://img.shields.io/badge/skills-5_modular-22D3EE" alt="5 modular skills" />
+    <img src="https://img.shields.io/badge/skills.sh-compatible-A78BFA" alt="skills.sh compatible" />
     <img src="https://img.shields.io/badge/output-SVG%20%E2%86%92%202x%20PNG-34D399" alt="SVG to 2x PNG" />
   </p>
 
   <p>
+    <a href="#why-r-ui">Why</a> •
     <a href="#installation">Install</a> •
-    <a href="#available-skills">Skills</a> •
-    <a href="#design-system">Design System</a> •
-    <a href="#preview">Preview</a> •
+    <a href="#skills">Skills</a> •
+    <a href="#generic-color-system">Colors</a> •
+    <a href="#previews">Previews</a> •
+    <a href="#usage-examples">Examples</a> •
     <a href="#license">License</a>
   </p>
 </div>
 
 ---
 
+## Why r-UI?
+
+- **Palette-agnostic by design**: neutral dark obsidian-slate (and optional light frost-slate) surfaces paired with a 4-stop swappable accent ramp — swap colors per project without rebuilding layouts.
+- **Modular & composable**: install the full suite or pick only the skill you need (`logo`, `banner`, `readme`, `social-post`, or `tokens`).
+- **Self-contained vector assets**: zero external font downloads or flaky image generators — pure SVG rendered locally to sharp 2× Retina PNGs via headless Chrome/Chromium.
+- **Consistent brand system across touchpoints**: your app icon, `README.md` banner, Open Graph card, and LinkedIn/X launch visual all share the exact same geometry, grids, and visual craft.
+- **Language & framework agnostic**: works equally well for Rust, Swift, TypeScript, Python, Go, CLIs, libraries, and web apps.
+
 ## Installation
 
-Install via the [Skills CLI](https://skills.sh/) (`npx skills`):
+Install the full suite via the [Skills CLI](https://skills.sh/):
 
 ```sh
 npx skills add ruivalente99/r-UI
 ```
 
-Install a specific skill globally:
+Install individual skills globally (`-g`):
 
 ```sh
-npx skills add ruivalente99/r-UI@obsidian-dev-graphics -g
+npx skills add ruivalente99/r-UI@r-ui-tokens -g
+npx skills add ruivalente99/r-UI@r-ui-logo -g
+npx skills add ruivalente99/r-UI@r-ui-banner -g
+npx skills add ruivalente99/r-UI@r-ui-readme -g
+npx skills add ruivalente99/r-UI@r-ui-social-post -g
 ```
 
 ### Manual Installation
 
-Copy the skill folder directly into your workspace or global skills directory:
-
 ```sh
 # Project-local
-cp -R skills/obsidian-dev-graphics .agents/skills/
+cp -R skills/r-ui-* .agents/skills/
 
 # Global
-cp -R skills/obsidian-dev-graphics ~/.agents/skills/
+cp -R skills/r-ui-* ~/.agents/skills/
 ```
 
-## Available Skills
+> **Note:** Skills that export PNGs (`r-ui-logo`, `r-ui-banner`, `r-ui-social-post`) bundle `scripts/render-svg.sh`, which uses locally installed Google Chrome or Chromium.
 
-| Skill | Description |
-| --- | --- |
-| [`obsidian-dev-graphics`](skills/obsidian-dev-graphics/SKILL.md) | Self-contained SVG → 2× Retina PNG design system for `1:1` LinkedIn/X launch cards, `README` banners, Open Graph cards, and terminal-style benchmark/meme comparison charts. |
+## Skills
 
-Each skill includes:
-- `SKILL.md` — concise tokens, layout blueprints, chart patterns, and mandatory visual QA checklist.
-- `scripts/render-svg.sh` — headless Chrome/Chromium renderer (`<input.svg> <output.png> [width] [height] [scale]`).
-- `references/svg-starter-1x1.svg` — customizable `1080×1080` starter template.
+| Skill | Output | Description |
+| --- | --- | --- |
+| [`r-ui-tokens`](skills/r-ui-tokens/SKILL.md) | Design spec | Shared dark/light neutral surfaces, typography stacks, grid rules, and 4-stop swappable accent contract |
+| [`r-ui-logo`](skills/r-ui-logo/SKILL.md) | `256×256` SVG → PNG | Geometric app icons, CLI marks, and layered monograms inside a precision squircle |
+| [`r-ui-banner`](skills/r-ui-banner/SKILL.md) | `840×220` & `1200×630` | Horizontal `README` hero banners and Open Graph / social preview cards |
+| [`r-ui-readme`](skills/r-ui-readme/SKILL.md) | `README.md` | High-signal, developer-first README architecture, badge curation, tables, and accuracy checklist |
+| [`r-ui-social-post`](skills/r-ui-social-post/SKILL.md) | `1080×1080` → `2160×2160` | `1:1` LinkedIn/X launch cards (charts, meme comparisons, 2×2 feature grids) + authentic post copy |
 
-## Design System
+## Generic Color System
 
-- **Canvas & Lighting:** obsidian-slate gradient (`#141C29` → `#0D121B` → `#090D14`), radial-masked `36px` precision grid, top `3px` accent hairline, dual warm/cool ambient glows.
-- **Surfaces:** translucent glassmorphic cards (`#101826` / `#111926`) with crisp slate border gradients.
-- **Swappable Accent Ramps:**
-  - **Swift Orange (default):** `#FFD470` → `#FF8A33` → `#F04E37`
-  - **Electric Cyan:** `#67E8F9` → `#22D3EE` → `#0284C7`
-  - **Emerald Terminal:** `#6EE7B7` → `#34D399` → `#059669`
-  - **Indigo Violet:** `#C4B5FD` → `#8B5CF6` → `#6366F1`
-- **Blueprints:** `1:1` Social Launch Card (`1080×1080` → `2160×2160`), `README` Banner (`840×220`), and Open Graph / `16:9` Card (`1200×630`).
-- **Rendering Requirement:** Google Chrome or Chromium installed locally for headless 2× Retina PNG export.
+Every graphic separates **neutral surfaces** from a **4-stop accent ramp** (`ACCENT_LIGHT`, `ACCENT_MID`, `ACCENT_DEEP`, `ACCENT_TINT`) plus an optional `ACCENT_COUNTER` sheen:
 
-## Preview
+| Palette | `ACCENT_LIGHT` | `ACCENT_MID` | `ACCENT_DEEP` | `ACCENT_TINT` | `ACCENT_COUNTER` |
+| --- | --- | --- | --- | --- | --- |
+| **Cyan** *(default)* | `#67E8F9` | `#22D3EE` | `#0284C7` | `#A5F3FC` | `#A78BFA` |
+| **Emerald** | `#6EE7B7` | `#34D399` | `#059669` | `#A7F3D0` | `#60A5FA` |
+| **Violet** | `#C4B5FD` | `#8B5CF6` | `#6366F1` | `#DDD6FE` | `#38BDF8` |
+| **Flame** | `#FFD470` | `#FF8A33` | `#F04E37` | `#FDBA74` | `#60A5FA` |
+| **Rose** | `#FDA4AF` | `#FB7185` | `#E11D48` | `#FECDD3` | `#818CF8` |
+| **Amber** | `#FDE68A` | `#FBBF24` | `#D97706` | `#FEF3C7` | `#38BDF8` |
+| **Monochrome** | `#F8FAFC` | `#CBD5E1` | `#64748B` | `#E2E8F0` | `#94A3B8` |
 
-Starter `1:1` launch card template rendered via `skills/obsidian-dev-graphics/scripts/render-svg.sh`:
+You can also pass any custom hex color and derive the remaining stops automatically (see [`r-ui-tokens`](skills/r-ui-tokens/SKILL.md)).
+
+## Previews
+
+Rendered directly from the generic starter templates in this repository:
 
 <div align="center">
-  <img src="assets/example-1x1.png" alt="r-UI obsidian-dev-graphics 1:1 starter preview" width="540" />
+  <img src="assets/example-logo.png" alt="r-ui-logo generic starter preview" width="160" />
+  <br /><br />
+  <img src="assets/example-1x1.png" alt="r-ui-social-post generic 1:1 starter preview" width="480" />
 </div>
 
 ## Usage Examples
 
-Once installed, ask your AI coding agent things like:
-
-- *"Create a 1:1 LinkedIn launch card for my CLI tool using `obsidian-dev-graphics`."*
-- *"Design a README banner matching `obsidian-dev-graphics` with an electric cyan accent."*
-- *"Build a terminal-style benchmark comparison chart and render it at 2× Retina PNG."*
+- *"Use `r-ui-logo` to create a minimalist geometric icon for my CLI using an **emerald** accent."*
+- *"Use `r-ui-banner` to design a `README` banner and an OG card for this repo in **violet**."*
+- *"Use `r-ui-readme` to rewrite our `README.md` cleanly and verify every command against the codebase."*
+- *"Use `r-ui-social-post` to create a 1:1 LinkedIn launch card with a benchmark chart and honest English copy."*
 
 ## License
 
