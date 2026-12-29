@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 1080" width="1080" height="1080" role="img" aria-label="PROJECT_NAME — Tagline">
+  <title>PROJECT_NAME — Tagline</title>
+  <defs>
+    <!-- Obsidian slate canvas background -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141C29" />
+      <stop offset="48%" stop-color="#0D121B" />
+      <stop offset="100%" stop-color="#090D14" />
+    </linearGradient>
+
+    <!-- CUSTOMIZE: Swap warm brand glow stops per project accent -->
+    <radialGradient id="warm-glow-tl" cx="12%" cy="10%" r="44%">
+      <stop offset="0%" stop-color="#FF6B2B" stop-opacity="0.22" />
+      <stop offset="55%" stop-color="#E8462E" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#FF6B2B" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="warm-glow-chart" cx="84%" cy="30%" r="36%">
+      <stop offset="0%" stop-color="#FF8A33" stop-opacity="0.18" />
+      <stop offset="60%" stop-color="#F04E37" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#F04E37" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Cool counterweight sheen -->
+    <radialGradient id="cool-glow" cx="90%" cy="10%" r="45%">
+      <stop offset="0%" stop-color="#60A5FA" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#60A5FA" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Top accent hairline -->
+    <linearGradient id="top-accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFCF6E" stop-opacity="0" />
+      <stop offset="22%" stop-color="#FF8C36" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#E8492E" stop-opacity="0.5" />
+      <stop offset="100%" stop-color="#E8492E" stop-opacity="0" />
+    </linearGradient>
+
+    <!-- Background precision grid mask -->
+    <radialGradient id="grid-mask-grad" cx="54%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.85" />
+      <stop offset="65%" stop-color="#FFFFFF" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0" />
+    </radialGradient>
+    <mask id="grid-mask">
+      <rect x="0" y="0" width="1080" height="1080" fill="url(#grid-mask-grad)" />
+    </mask>
+
+    <!-- Icon squircle gradients -->
+    <linearGradient id="ic-bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1C273A" />
+      <stop offset="55%" stop-color="#111824" />
+      <stop offset="100%" stop-color="#0A0F16" />
+    </linearGradient>
+    <radialGradient id="ic-glow" cx="50%" cy="55%" r="48%">
+      <stop offset="0%" stop-color="#FF6B2B" stop-opacity="0.32" />
+      <stop offset="60%" stop-color="#E8462E" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#FF6B2B" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="ic-border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#556681" />
+      <stop offset="45%" stop-color="#2D394C" />
+      <stop offset="100%" stop-color="#1F2836" />
+    </linearGradient>
+
+    <!-- Wordmark & accent ramp -->
+    <linearGradient id="wordmark-grad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+    <linearGradient id="dot-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFD470" />
+      <stop offset="100%" stop-color="#F04E37" />
+    </linearGradient>
+
+    <!-- Chart gradients -->
+    <linearGradient id="hero-line" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E6462B" />
+      <stop offset="48%" stop-color="#FF8A33" />
+      <stop offset="100%" stop-color="#FFD470" />
+    </linearGradient>
+    <linearGradient id="hero-area" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FF8A33" stop-opacity="0.32" />
+      <stop offset="62%" stop-color="#E6462B" stop-opacity="0.09" />
+      <stop offset="100%" stop-color="#E6462B" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="card-border-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" stop-opacity="0.85" />
+      <stop offset="50%" stop-color="#273244" stop-opacity="0.85" />
+      <stop offset="100%" stop-color="#334155" stop-opacity="0.8" />
+    </linearGradient>
+
+    <filter id="card-shadow" x="-10%" y="-10%" width="120%" height="128%">
+      <feDropShadow dx="0" dy="14" stdDeviation="20" flood-color="#020408" flood-opacity="0.52" />
+    </filter>
+    <filter id="line-glow" x="-15%" y="-25%" width="130%" height="150%">
+      <feGaussianBlur stdDeviation="5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+
+    <pattern id="grid-pat" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1" />
+    </pattern>
+  </defs>
+
+  <!-- Base canvas -->
+  <rect width="1080" height="1080" fill="url(#bg)" />
+  <rect width="1080" height="1080" fill="url(#grid-pat)" mask="url(#grid-mask)" />
+  <rect width="1080" height="1080" fill="url(#warm-glow-tl)" />
+  <rect width="1080" height="1080" fill="url(#warm-glow-chart)" />
+  <rect width="1080" height="1080" fill="url(#cool-glow)" />
+  <rect x="0" y="0" width="1080" height="3" fill="url(#top-accent)" />
+  <rect x="1" y="1" width="1078" height="1078" fill="none" stroke="#334155" stroke-opacity="0.45" stroke-width="1.5" />
+
+  <!-- ==================== HEADER ==================== -->
+  <!-- CUSTOMIZE: Replace icon mark path inside this squircle -->
+  <g transform="translate(44, 52) scale(0.359375)">
+    <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#ic-bg-grad)" />
+    <rect x="8" y="8" width="240" height="240" rx="54" fill="url(#ic-glow)" />
+    <rect x="11" y="11" width="234" height="234" rx="51" fill="none" stroke="#FFFFFF" stroke-opacity="0.08" stroke-width="1.5" />
+    <rect x="8" y="8" width="240" height="240" rx="54" fill="none" stroke="url(#ic-border-grad)" stroke-width="3.2" />
+    <path d="M84 128 L116 160 L176 96" fill="none" stroke="url(#dot-grad)" stroke-width="26" stroke-linecap="round" stroke-linejoin="round" />
+  </g>
+
+  <g transform="translate(156, 0)">
+    <text x="0" y="102"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif"
+          font-size="60" font-weight="700" letter-spacing="-2.2"
+          fill="url(#wordmark-grad)">project<tspan fill="url(#dot-grad)" dx="1">.</tspan></text>
+    <text x="2" y="133"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif"
+          font-size="18.5" font-weight="400" letter-spacing="-0.2"
+          fill="#94A3B8">Short tagline describing what it does</text>
+  </g>
+
+  <!-- Status pill (widen if label is longer) -->
+  <g transform="translate(786, 76)">
+    <rect x="0" y="0" width="250" height="44" rx="22" fill="#131C2A" fill-opacity="0.9" stroke="#334155" stroke-width="1.2" />
+    <circle cx="28" cy="22" r="5" fill="#34D399" />
+    <circle cx="28" cy="22" r="9.5" fill="#34D399" fill-opacity="0.18" />
+    <text x="139" y="27.5" text-anchor="middle"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="15.5" font-weight="600" fill="#E2E8F0">v1.0.0 · release</text>
+  </g>
+
+  <!-- ==================== HERO BENCHMARK / TERMINAL CARD ==================== -->
+  <g filter="url(#card-shadow)">
+    <rect x="44" y="178" width="992" height="470" rx="20" fill="#101826" fill-opacity="0.88" stroke="url(#card-border-grad)" stroke-width="1.4" />
+  </g>
+
+  <line x1="44" y1="226" x2="1036" y2="226" stroke="#1E293B" stroke-width="1.2" />
+  <circle cx="72" cy="202" r="5" fill="#475569" />
+  <circle cx="90" cy="202" r="5" fill="#475569" />
+  <circle cx="108" cy="202" r="5" fill="#475569" />
+  <text x="130" y="207"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="15" font-weight="500" fill="#94A3B8">comparison.bench</text>
+
+  <rect x="854" y="189" width="160" height="26" rx="13" fill="#1E293B" fill-opacity="0.85" stroke="#FF8A33" stroke-opacity="0.45" stroke-width="1" />
+  <text x="934" y="206.5" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="12.5" font-weight="600" fill="#FDBA74">100% scientific*</text>
+
+  <!-- Plot grid -->
+  <g stroke="#334155" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="5 6">
+    <line x1="150" y1="286" x2="978" y2="286" />
+    <line x1="150" y1="354" x2="978" y2="354" />
+    <line x1="150" y1="422" x2="978" y2="422" />
+    <line x1="150" y1="490" x2="978" y2="490" />
+    <line x1="357" y1="268" x2="357" y2="558" />
+    <line x1="564" y1="268" x2="564" y2="558" />
+    <line x1="771" y1="268" x2="771" y2="558" />
+    <line x1="978" y1="268" x2="978" y2="558" />
+  </g>
+
+  <!-- Hero area + curves -->
+  <path d="M 150 534 C 320 526, 470 492, 620 416 C 750 350, 860 304, 950 288 L 950 558 L 150 558 Z" fill="url(#hero-area)" />
+  <path d="M 150 530 C 310 518, 450 502, 610 490 C 750 480, 860 472, 950 462"
+        fill="none" stroke="#64748B" stroke-width="3.5" stroke-linecap="round" stroke-dasharray="9 7" />
+  <path d="M 150 534 C 320 526, 470 492, 620 416 C 750 350, 860 304, 950 288"
+        fill="none" stroke="url(#hero-line)" stroke-width="5.5" stroke-linecap="round" filter="url(#line-glow)" />
+
+  <!-- Axes -->
+  <g stroke="#94A3B8" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <line x1="150" y1="558" x2="150" y2="256" />
+    <path d="M 143 266 L 150 256 L 157 266" />
+    <line x1="150" y1="558" x2="990" y2="558" />
+    <path d="M 980 551 L 990 558 L 980 565" />
+  </g>
+
+  <circle cx="150" cy="532" r="4.5" fill="#94A3B8" />
+  <circle cx="950" cy="462" r="6" fill="#64748B" stroke="#0D121B" stroke-width="2" />
+  <g transform="translate(808, 412)">
+    <rect x="0" y="0" width="142" height="36" rx="10" fill="#172030" stroke="#475569" stroke-width="1.2" />
+    <line x1="16" y1="18" x2="36" y2="18" stroke="#94A3B8" stroke-width="2.5" stroke-dasharray="5 3" stroke-linecap="round" />
+    <text x="46" y="23" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="600" fill="#CBD5E1">Baseline</text>
+  </g>
+
+  <circle cx="950" cy="288" r="16" fill="#FF8A33" fill-opacity="0.24" />
+  <circle cx="950" cy="288" r="7.5" fill="#FFF7E0" stroke="#FF8A33" stroke-width="3" />
+  <g transform="translate(674, 248)">
+    <rect x="0" y="0" width="244" height="42" rx="12" fill="#1A171C" fill-opacity="0.95" stroke="#FF8A33" stroke-opacity="0.8" stroke-width="1.5" />
+    <circle cx="22" cy="21" r="5" fill="#FF8A33" />
+    <text x="131" y="26.5" text-anchor="middle"
+          font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif"
+          font-size="16.5" font-weight="700" fill="#FFFFFF">project<tspan fill="#FDBA74" font-weight="500"> · highlight</tspan></text>
+  </g>
+
+  <!-- Axis labels -->
+  <text x="94" y="407" text-anchor="middle" transform="rotate(-90 94 407)"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="15" font-weight="700" letter-spacing="2.2" fill="#CBD5E1">Y AXIS LABEL <tspan font-size="18" dy="1">↑</tspan></text>
+  <text x="570" y="596" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="15" font-weight="700" letter-spacing="2.2" fill="#CBD5E1">X AXIS LABEL <tspan font-size="18" dy="1">→</tspan></text>
+  <text x="1008" y="630" text-anchor="end"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="12" fill="#64748B">*footnote / disclaimer</text>
+
+  <!-- ==================== 2x2 CORE FEATURES GRID ==================== -->
+  <g transform="translate(44, 676)">
+    <rect x="0" y="0" width="484" height="122" rx="16" fill="#111926" fill-opacity="0.82" stroke="#334155" stroke-opacity="0.8" stroke-width="1.2" />
+    <rect x="22" y="22" width="12" height="12" rx="4" fill="#FF8A33" />
+    <text x="46" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">Feature One</text>
+    <text x="22" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">Concise first line describing benefit,</text>
+    <text x="22" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">kept short for mobile feeds.</text>
+  </g>
+
+  <g transform="translate(552, 676)">
+    <rect x="0" y="0" width="484" height="122" rx="16" fill="#111926" fill-opacity="0.82" stroke="#334155" stroke-opacity="0.8" stroke-width="1.2" />
+    <rect x="22" y="22" width="12" height="12" rx="4" fill="#34D399" />
+    <text x="46" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">Feature Two</text>
+    <text x="22" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">Concise first line describing benefit,</text>
+    <text x="22" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">kept short for mobile feeds.</text>
+  </g>
+
+  <g transform="translate(44, 818)">
+    <rect x="0" y="0" width="484" height="122" rx="16" fill="#111926" fill-opacity="0.82" stroke="#334155" stroke-opacity="0.8" stroke-width="1.2" />
+    <rect x="22" y="22" width="12" height="12" rx="4" fill="#60A5FA" />
+    <text x="46" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">Feature Three</text>
+    <text x="22" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">Concise first line describing benefit,</text>
+    <text x="22" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">kept short for mobile feeds.</text>
+  </g>
+
+  <g transform="translate(552, 818)">
+    <rect x="0" y="0" width="484" height="122" rx="16" fill="#111926" fill-opacity="0.82" stroke="#334155" stroke-opacity="0.8" stroke-width="1.2" />
+    <rect x="22" y="22" width="12" height="12" rx="4" fill="#FFD470" />
+    <text x="46" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" letter-spacing="-0.3" fill="#F8FAFC">Feature Four</text>
+    <text x="22" y="68" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">Concise first line describing benefit,</text>
+    <text x="22" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif" font-size="15" fill="#94A3B8">kept short for mobile feeds.</text>
+  </g>
+
+  <!-- ==================== FOOTER ==================== -->
+  <g transform="translate(44, 972)">
+    <rect x="0" y="0" width="318" height="54" rx="14" fill="#111926" fill-opacity="0.95" stroke="#334155" stroke-width="1.2" />
+    <text x="24" y="34"
+          font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+          font-size="19" font-weight="600" fill="#FF8A33">$<tspan fill="#E2E8F0" dx="10">install command</tspan></text>
+  </g>
+
+  <text x="1036" y="1006" text-anchor="end"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace"
+        font-size="15.5" font-weight="500" fill="#94A3B8">github.com/you/project  ·  docs.url</text>
+</svg>
